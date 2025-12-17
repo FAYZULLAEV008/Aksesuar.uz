@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloqa - MySite</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">MySite</a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Bosh sahifa</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> Biz haqimizda</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Xizmatlar</a></li>
+                <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Aloqa</a></li>
+                <li><a href="#" class="btn-login"><i class="fas fa-sign-in-alt"></i> Kirish</a></li>
+            </ul>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <header class="hero" style="background: linear-gradient(135deg, #3498db, #2ecc71);">
+        <div class="container">
+            <h1>Biz bilan bog'laning</h1>
+            <p>Har qanday savol yoki taklifingiz bo'lsa, bizga yozing</p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Xabar yuborish</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> Ismingiz</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email manzil</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> Telefon raqam</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject"><i class="fas fa-tag"></i> Mavzu</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Mavzuni tanlang</option>
+                                <option value="web">Veb-sayt yaratish</option>
+                                <option value="design">Dizayn xizmati</option>
+                                <option value="seo">SEO optimallashtirish</option>
+                                <option value="support">Texnik yordam</option>
+                                <option value="other">Boshqa</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-comment"></i> Xabaringiz</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Yangiliklar haqida xabar berishga roziman</label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Xabarni yuborish
+                        </button>
+                        
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container">
+                    <h2>Aloqa ma'lumotlari</h2>
+                    
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Manzilimiz</h3>
+                                <p>Toshkent shahri, Yunusobod tumani</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Telefon raqam</h3>
+                                <p>+998 90 123 45 67</p>
+                                <p>+998 71 234 56 78</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email manzil</h3>
+                                <p>info@mysite.uz</p>
+                                <p>support@mysite.uz</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Ish vaqtimiz</h3>
+                                <p>Dushanba - Juma: 9:00 - 18:00</p>
+                                <p>Shanba: 10:00 - 16:00</p>
+                                <p>Yakshanba: Dam olish kuni</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h3>Ijtimoiy tarmoqlarda kuzatib boring</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon telegram">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-icon instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="social-icon youtube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <h3>Bizning joylashuvimiz</h3>
+                        <div class="map">
+                            <!-- Google Map yoki boshqa xarita -->
+                            <div class="map-image">
+                                <i class="fas fa-map"></i>
+                                <p>Xarita yuklanmoqda...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Tez-tez beriladigan savollar</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Loyihaning narxi qancha?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Loyihaning narxi uning murakkabligi, funktsiyalari va bajarilish muddatiga bog'liq. Bepul konsultatsiya uchun biz bilan bog'laning.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Loyiha qancha vaqtda tayyor bo'ladi?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oddiy veb-sayt 2-4 hafta ichida, murakkab loyihalar esa 1-3 oy ichida tayyor bo'ladi.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Sayt yaratilgandan keyin qo'llab-quvvatlash bormi?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ha, barcha loyihalarimiz uchun 6 oylik bepul texnik yordam beramiz. Keyin esa arzon narxlarda xizmat ko'rsatamiz.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>To'lovni qanday amalga oshiraman?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>To'lovni bank orqali, plastik karta yoki onlayn to'lov tizimlari orqali amalga oshirishingiz mumkin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MySite</h3>
+                    <p>Eng yaxshi veb-yechimlar</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tez havolalar</h3>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Aloqa</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +998 90 123 45 67</li>
+                        <li><i class="fas fa-envelope"></i> info@mysite.uz</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MySite. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Muvaffaqiyatli yuborildi!</h2>
+            <p>Xabaringiz qabul qilindi. Tez orada siz bilan bog'lanamiz.</p>
+            <button class="btn-primary" id="closeSuccessModal">OK</button>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Kirish</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Parol" required>
+                <button type="submit">Kirish</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/contact.js"></script>
+</body>
+</html>

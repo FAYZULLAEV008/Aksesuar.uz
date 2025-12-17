@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - MySite</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">MySite</a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Bosh sahifa</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> Biz haqimizda</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Xizmatlar</a></li>
+                <li><a href="portfolio.html" class="active"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Aloqa</a></li>
+                <li><a href="#" class="btn-login"><i class="fas fa-sign-in-alt"></i> Kirish</a></li>
+            </ul>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <header class="hero" style="background: linear-gradient(135deg, #e74c3c, #e67e22);">
+        <div class="container">
+            <h1>Bizning Portfolio</h1>
+            <p>Muvaffaqiyatli loyihalarimiz va mijozlarimizning hikoyalari</p>
+        </div>
+    </header>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">Hammasi</button>
+                <button class="filter-btn" data-filter="web">Veb-saytlar</button>
+                <button class="filter-btn" data-filter="design">Dizayn</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="filter-btn" data-filter="mobile">Mobil ilovalar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid">
+        <div class="container">
+            <div class="portfolio-items" id="portfolioItems">
+                <!-- JavaScript bilan yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="portfolio-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>150+</h3>
+                    <p>Bajarilgan loyihalar</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <h3>85+</h3>
+                    <p>Mamnun mijozlar</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-trophy"></i>
+                    <h3>25+</h3>
+                    <p>Mukofotlar</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-globe"></i>
+                    <h3>10+</h3>
+                    <p>Mamlakatlar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Mijozlarimiz fikrlari</h2>
+            <p class="section-subtitle">Biz haqimizda nima deyishadi</p>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <p>"Ajoyib ish! Saytimiz 3 oy ichida Google'da birinchi o'ringa chiqdi. Rahmat!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mijoz">
+                            <div>
+                                <h4>Ali Karimov</h4>
+                                <span>Restoran egasi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"Professional jamoa. Vaqtida yetkazib berish va ajoyib sifat. Tavsiya etaman!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Mijoz">
+                            <div>
+                                <h4>Dilnoza Xasanova</h4>
+                                <span>Fashion Store direktori</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"Onlayn do'konimiz uchun mukammal yechim. Savdo 200% oshdi!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Mijoz">
+                            <div>
+                                <h4>Shavkat Ismoilov</h4>
+                                <span>Elektronika do'koni</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-controls">
+                <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <h2>Sizning loyihangiz ham bu yerda bo'lishini xohlaysizmi?</h2>
+            <p>Biz bilan bog'laning va sizning biznesingizni rivojlantirishga yordam bering</p>
+            <a href="contact.html" class="btn-primary">Loyihani boshlash</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MySite</h3>
+                    <p>Eng yaxshi veb-yechimlar</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tez havolalar</h3>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Ijtimoiy tarmoqlar</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MySite. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <!-- JavaScript bilan to'ldiriladi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Kirish</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Parol" required>
+                <button type="submit">Kirish</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/portfolio.js"></script>
+</body>
+</html>
